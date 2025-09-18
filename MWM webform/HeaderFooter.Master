@@ -1,0 +1,149 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="HeaderFooter.master.cs" Inherits="MWM_webform.HeaderFooter" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>SPECSY</title>
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+
+    <!-- Custom CSS -->
+    <link href="<%= ResolveUrl("~/site.css?v=2") %>" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <form id="form1" runat="server">
+       <header class="navbar navbar-expand-lg navbar-light p-3 fixed-top">
+            <div class="container-fluid">
+                <!-- Logo -->
+                <asp:HyperLink ID="hlHome" runat="server" NavigateUrl="/" CssClass="navbar-brand">
+                    <asp:Image ID="imgLogo" runat="server" ImageUrl="~/Images/logo.png" AlternateText="SPECSY Logo" CssClass="logo" />
+                </asp:HyperLink>
+
+                <!-- Navbar Toggler -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                        aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+
+                <!-- Navbar Links -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Public_pages/About.aspx">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Public_pages/ProductList.aspx">Products</a></li>  
+                    </ul>
+
+                    <!-- Right-side Login/User Menu -->
+                    <div class="d-flex align-items-center">
+                        <asp:PlaceHolder ID="phLogin" runat="server" Visible="true">
+                            <a href="/Account/LoginForm.aspx" class="btn btn-outline-secondary me-2">
+                                <i class="fas fa-sign-in-alt me-1"></i> Login
+                            </a>
+                            <asp:HyperLink ID="hlRegister" runat="server" CssClass="btn btn-primary" NavigateUrl="~/Account/RegisterForm.aspx">
+                                Sign up
+                            </asp:HyperLink>
+                        </asp:PlaceHolder>
+
+                        <asp:PlaceHolder ID="phUserMenu" runat="server" Visible="false">
+
+                            <asp:PlaceHolder ID="phCart" runat="server" Visible="True">
+                                <asp:HyperLink NavigateUrl="~/Member_pages/cart.aspx" runat="server" CssClass="cart-link">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </asp:HyperLink>
+                            </asp:PlaceHolder>
+
+                            <div class="dropdown">
+                                <button class="btn btn-outline-secondary dropdown-toggle" type="button" id="userDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="fas fa-user"></i> <asp:Label ID="lblUsername" runat="server" CssClass="ms-1"></asp:Label>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown">
+                                    <asp:PlaceHolder ID="phProfile" runat="server" Visible="true">
+                                        <li><a class="dropdown-item" href="/Member_pages/UserProfile.aspx">Profile</a></li>
+                                    </asp:PlaceHolder>
+
+                                    <asp:PlaceHolder ID="phAdminDashboard" runat="server" Visible="false">
+                                        <li class="dropdown-item">
+                                            <a class="nav-link" href="/Admin_pages/AdminDashboard.aspx">Dashboard</a>
+                                        </li>
+                                    </asp:PlaceHolder>
+                                    <li>
+                                        <a class="dropdown-item d-flex justify-content-between align-items-center" href="/Account/Logout.aspx">
+                                            Logout
+                                            <asp:Image ID="Image1" runat="server" ImageUrl="~/Images/logout-logo.png" CssClass="ms-2" Width="16" />
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </asp:PlaceHolder>
+                    </div>
+
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="container-fliud">
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+            </div>
+        </main>
+
+        <footer class="bg-dark text-white py-4">
+            <div class="container">
+                <div class="row">
+                        <!-- About Us  -->
+                    <div class="col-md-6">
+                            <div class="footer-about">
+                                <h5 class="mb-3">About SPECSY</h5>
+                                <p>SPECSY is a premium eyewear brand dedicated to crafting high-quality, stylish glasses that combine comfort, durability, and contemporary design. Our mission is to help you see the world better while looking your best.</p>
+                                <p class="mb-0"><strong>Address:</strong> Kathmandu, Nepal</p>
+                                <p class="mb-0"><strong>Email:</strong> info@specsy.com</p>
+                                <p class="mb-0"><strong>Phone:</strong> (555) 123-4567</p>
+                               
+                            </div>
+                        
+                        </div>
+                    <!-- Social Links -->
+                    <div class="col-md-6">
+                        <div class="social-icons my-3">
+                            <hr class=" bg-light">
+                            <h5 class="mb-3">Social Links</h5>
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            <hr class=" bg-light">
+                        </div>
+                        <div class="footer-quicklinks my-4">
+                               <h5>Quick Links</h5>
+                                
+                                <ul>
+                                      <li><a href="/">Home</a></li>
+                                      <li><a href="/About.apsx">About US </a></li>
+                                      <li><a href="/Public_pages/ProductList.aspx">Product</a></li>
+                                </ul>
+                        </div>
+                    </div>
+                
+                    <hr class="my-3 bg-light">
+                
+                    <div class="text-center">
+                    <p class="mb-0">&copy; 2025 SPECSY. All rights reserved.</p>
+                </div>
+                </div>
+            </div>
+        </footer>
+    </form>
+
+    <!-- Bootstrap JS Bundle (with Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>

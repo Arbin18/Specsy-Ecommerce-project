@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MWM webform", "MWM webform\MWM webform.csproj", "{BE2D1B73-0633-4029-B3F6-FE0FBF2D1A65}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BE2D1B73-0633-4029-B3F6-FE0FBF2D1A65}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE2D1B73-0633-4029-B3F6-FE0FBF2D1A65}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE2D1B73-0633-4029-B3F6-FE0FBF2D1A65}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE2D1B73-0633-4029-B3F6-FE0FBF2D1A65}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B2DA17F8-2310-4827-8EA5-183B94BE1568}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,261 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background-image: url('../Images/BG-image.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important; /* Keeps the background static while scrolling */
+    color: white !important;
+}
+
+/* Responsive Background for Smaller Screens */
+@media (max-width: 768px) {
+    body {
+        background-size: contain !important; /* Ensures full visibility of the image */
+        background-attachment: scroll !important; /* Allows scrolling */
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        background-size: cover !important; /* Covers entire screen */
+        background-position: top center !important; /* Adjust position for mobile */
+    }
+}
+
+/* Login Container */
+.login-container {
+    width: 90%;
+    max-width: 400px;
+    margin: 4rem auto;
+    padding: 2.5rem;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .login-container:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Logo */
+    .login-container img {
+        max-width: 160px;
+        filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+    }
+
+    /* Title styling */
+    .login-container p {
+        font-size: 20px;
+        font-weight: 600;
+        color: white;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        letter-spacing: 0.5px;
+    }
+
+/* Input group */
+.input-group {
+    position: relative;
+    margin: 1.8rem 0;
+    text-align: left;
+}
+
+/* Enhanced label styling */
+label, .input-label, #lblUsername, #lblPassword {
+    color: #ffffff !important; /* Brighter white color for better visibility */
+    font-weight: 500;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3); /* Text shadow for better readability */
+    font-size: 16px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* Username/Password text */
+.form-label, .input-group label {
+    color: #ffffff !important;
+    font-weight: 500;
+    margin-bottom: 8px;
+    display: block;
+    font-size: 16px;
+}
+
+/* Input field styling with white background */
+.input-field,
+input[type="text"],
+input[type="password"],
+.form-control,
+#txtUsername,
+#txtPassword {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.9) !important; /* White background with slight transparency */
+    color: #333 !important; /* Dark text for better contrast */
+    font-size: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+    .input-field:focus,
+    input[type="text"]:focus,
+    input[type="password"]:focus,
+    .form-control:focus {
+        outline: none;
+        border-color: #3a8eff;
+        background-color: #ffffff !important;
+        box-shadow: 0 0 0 3px rgba(58, 142, 255, 0.15);
+    }
+
+/* Placeholder styling */
+::placeholder,
+input::placeholder {
+    color: #aaa;
+    opacity: 1;
+}
+
+/* Professional error message styling */
+.error-message,
+#lblMessage,
+.validation-error,
+.alert-danger {
+    display: block;
+    width: 100%;
+    padding: 10px 15px;
+    margin: 0 0 20px 0;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    border-left: 4px solid #dc3545;
+    color: #dc3545 !important;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: left;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+    /* Error icon for additional professionalism */
+    .error-message::before,
+    #lblMessage::before,
+    .validation-error::before,
+    .alert-danger::before {
+        content: "⚠️";
+        margin-right: 8px;
+        font-size: 14px;
+    }
+
+/* Password field and eye icon adjustments */
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.toggle-password,
+.password-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+    z-index: 2;
+    background: none;
+    border: none;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 40px;
+}
+
+    .toggle-password:hover,
+    .password-toggle:hover {
+        color: rgba(0, 0, 0, 0.4);
+    }
+
+/* Password input field padding adjustment */
+input[type="password"] {
+    padding-right: 40px; /* Make room for the eye icon */
+}
+
+
+/* Password field container styling */
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+/* Fix for password visibility toggle */
+input[type="password"] {
+    padding-right: 45px; /* Make room for the eye icon */
+}
+
+/* Placeholder styling */
+::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+    opacity: 1;
+}
+
+/* Registration link styling */
+.register-link a, a.register {
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+    .register-link a:hover, a.register:hover {
+        text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+        text-decoration: underline;
+    }
+
+/* Button container */
+.button-group {
+    margin-top: 2rem;
+}
+
+/* Login Button */
+.btn-login {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: #007BFF;
+    color: white;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+
+    .btn-login:hover {
+        background-color: #0069d9;
+        box-shadow: 0 6px 15px rgba(0, 123, 255, 0.4);
+        transform: translateY(-2px);
+    }
+
+    .btn-login:active {
+        transform: translateY(1px);
+        box-shadow: 0 2px 6px rgba(0, 123, 255, 0.2);
+    }
+
+/* Register link styling */
+.register-link {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+
+footer {
+    display: none !important;
+}
